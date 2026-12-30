@@ -41,9 +41,15 @@ Generated files are included in TypeScript checking and production builds. ESLin
 
 The first safe runtime status consumption point is a future client-side operational evidence integration that reads `/api/v1/health` and `/api/v1/version` after hydration. Do not wire live backend calls into the public app until a follow-up issue explicitly expands the scope.
 
-## Next Implementation Step
+## Dublin homepage
 
-The next frontend PR should grow the design system primitives and add visual regression evidence for meaningful UI changes.
+The static export includes the introduction, GitHub link and contact details. Set `PORTFOLIO_CONTACT_EMAIL` in the build environment or the ignored `frontend/.env.local` to include a public email link. Anyone with the exported HTML can read this address. An absent or invalid address leaves LinkedIn available.
+
+The illustration uses the Dublin clock and local daylight estimates before weather data arrives. The browser requests [Open-Meteo current conditions and sunrise times](https://open-meteo.com/en/docs) for fixed Dublin coordinates. This is a third-party request without credentials or a referrer. The page never asks for the visitor's location. Keep the attribution and check the [terms of use](https://open-meteo.com/en/terms) for the intended deployment.
+
+The weather feed follows the model's quarter-hour updates and can reuse a reading from the current browser tab. Readings expire after 35 minutes. During an outage the clock, manual controls and contact links continue to work. A manual preview hides the observed temperature until the visitor returns to Dublin now.
+
+Run `npm run test:skyline` for the clock, daylight and weather model tests. For visual changes check a short laptop screen and a narrow phone. Check the home, About and Contact views with reduced motion enabled, then try Dawn, Dusk, a weather change and a return to the current conditions.
 
 ## Local Commands
 
@@ -51,6 +57,7 @@ The next frontend PR should grow the design system primitives and add visual reg
 node --version # Node 22.13.0 or newer
 npm install
 npm run lint
+npm run test:skyline
 npm run typecheck
 npm run build
 npm run accessibility

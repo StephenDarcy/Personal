@@ -11,25 +11,34 @@
     "build": "next build",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
+    "test": "npm run test:skyline",
+    "test:skyline": "node --experimental-strip-types --test scripts/dublin.test.mjs",
     "accessibility": "node scripts/check-accessibility.mjs",
     "contracts:generate": "node scripts/generate-runtime-status-client.mjs",
     "contracts:check": "node scripts/check-runtime-status-client-drift.mjs"
   },
   "dependencies": {
-    "next": "16.2.4",
+    "next": "16.5.3",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "@hey-api/openapi-ts": "0.97.0",
+    "@hey-api/openapi-ts": "0.97.3",
     "@types/node": "22.19.17",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "eslint": "9.39.4",
-    "eslint-config-next": "16.2.4",
+    "eslint-config-next": "16.5.3",
     "typescript": "5.9.3"
   },
   "overrides": {
-    "postcss": "8.5.12"
+    "postcss": "8.5.35",
+    "@hey-api/shared": {
+      "cross-spawn": "7.1.2",
+      "semver": "7.8.6"
+    },
+    "@hey-api/json-schema-ref-parser": {
+      "js-yaml": "4.3.3"
+    }
   }
 }

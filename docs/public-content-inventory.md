@@ -14,7 +14,7 @@ This inventory tracks content that may be used on the public site. It separates 
 | --- | --- | --- | --- |
 | Name | Stephen Darcy | ready to publish | User-approved. |
 | Location | Dublin, Ireland | ready to publish | User-approved. |
-| Role/title | Full-stack software engineer | ready to publish | User-approved direction; avoids current company or internal role detail. |
+| Role/title | Senior software engineer | ready to publish | Stephen confirmed the role. Its placement in the introduction is proposed for review. |
 | Experience | 4 years of professional experience | ready to publish | User-approved. |
 | GitHub | `https://github.com/StephenDarcy` | ready to publish | User-approved. |
 | LinkedIn | `https://www.linkedin.com/in/stephen-darcy-0871141b8/` | ready to publish | User-approved. |
@@ -23,10 +23,9 @@ This inventory tracks content that may be used on the public site. It separates 
 
 | Candidate | Status | Notes |
 | --- | --- | --- |
-| Stephen Darcy is a full-stack software engineer in Dublin, Ireland, building polished interfaces, reliable services, and cloud-ready delivery paths. | needs rewriting | Strong v1 candidate. Confirm exact tone before publishing. |
-| I work across frontend, Java services, AWS-oriented delivery, and the engineering practices that keep software maintainable. | needs rewriting | Useful about-section candidate. Confirm first-person style before publishing. |
-| I like building software that feels considered from the interface down to the delivery pipeline. | needs rewriting | Human, public-safe, and not tied to any company-specific detail. Confirm whether this feels like Stephen. |
-| Personal interests, including the dog reference. | not for v1 | Can be added later if Stephen wants a more personal about section. Needs exact wording and tone approval first. |
+| I build software that’s easy to use and easy to change. | ready to publish | Short introduction for the Dublin homepage. |
+| I work on everything from user interfaces to APIs. I’m particularly interested in how teams test software and decide when it’s ready to ship. | ready to publish | Engineering focus for the Dublin homepage. |
+| Sea fishing, gaming and cooking | ready to publish | Keep interests general and in a single sentence. |
 
 ## Skills and Stack
 
@@ -42,7 +41,7 @@ This inventory tracks content that may be used on the public site. It separates 
 | Accessibility | Accessibility | ready to publish | User-approved as `a11y`; expand for public readability. |
 | Observability | Observability | ready to publish | User-approved as `o11y`; expand for public readability. |
 | Kubernetes | Kubernetes | ready to publish | User-approved as `k8s`; expand for public readability. |
-| Developer automation tooling | Developer automation tooling | needs rewriting | User mentioned this area, but exact public wording needs approval before site copy. |
+| Developer tools | Developer tools | ready to publish | Keep the description independent of a particular employer. |
 
 ## Projects and Case Studies
 
@@ -58,7 +57,7 @@ This inventory tracks content that may be used on the public site. It separates 
 | Item | Status | Evidence or review need |
 | --- | --- | --- |
 | Company names | not for v1 | Explicitly excluded from public site content. |
-| Current job title or internal role split | not for v1 | Use the public title `Full-stack software engineer` instead. |
+| Internal job titles and role split | not for v1 | Use the public title above. |
 | Client, system, architecture, or delivery details from paid work | not for v1 | Exclude unless rewritten and explicitly approved for public use. |
 | Public-safe career summary without company detail | needs rewriting | Candidate only; must stay neutral, factual, and non-specific. |
 
@@ -68,18 +67,19 @@ This inventory tracks content that may be used on the public site. It separates 
 | --- | --- | --- |
 | GitHub profile | ready to publish | `https://github.com/StephenDarcy` |
 | LinkedIn profile | ready to publish | `https://www.linkedin.com/in/stephen-darcy-0871141b8/` |
-| Other public links | not for v1 | No other links approved. |
+| Public email | ready to publish | Use the designated build-time contact address. |
+| Weather sources | ready to publish | Link to Open-Meteo and the CC BY 4.0 licence alongside the scene controls. |
 
 ## Evidence Needs
 
 | Evidence item | Status | Notes |
 | --- | --- | --- |
-| Homepage screenshots | ready to publish | Existing visual evidence lives in `docs/visual-evidence/` and supports the first homepage slice. |
+| Homepage screenshots | ready to publish | The [desktop sunset](visual-evidence/2026-12-29-dublin-desktop.png) and [mobile night controls](visual-evidence/2026-12-29-dublin-mobile.png) show manual previews with no live readings. |
 | Public profile links | ready to publish | GitHub and LinkedIn URLs approved. |
 | Project screenshots | not for v1 | No prepared public projects or case studies. |
 | Claims beyond the approved facts and stack list | needs rewriting | Require supporting evidence before publishing. |
-| Short bio wording | needs rewriting | Pick one candidate, revise, and approve before using it on the site. |
+| Short bio wording | ready to publish | Use the engineering introduction and a single sentence on the interests above. |
 
 ## V1 Publishing Boundary
 
-For v1, the public site may use the approved facts, GitHub and LinkedIn links, and compact stack wording above. It should not include project galleries, case studies, company names, company-specific details, metrics, client references, screenshots from private work, or claims that have not been reviewed.
+For v1, the public site may use the approved facts, GitHub and LinkedIn links, designated contact email, weather credits, listed interests and compact stack wording above. It should not include project galleries, case studies, company names, company-specific details, metrics, client references, screenshots from private work, or claims that have not been reviewed.

@@ -4,7 +4,7 @@ This directory contains the public Spring Boot API.
 
 ## Ownership
 
-- Framework: Spring Boot 3.5.x.
+- Framework: Spring Boot 4.2.x. See [ADR 0011](../docs/adr/0011-spring-boot-4.md).
 - Runtime: Java 21.
 - Build: Maven.
 - Packaging: executable Spring Boot jar and Spring Boot buildpack image.
@@ -57,7 +57,7 @@ cd backend
 mvn --batch-mode spring-boot:build-image -Dspring-boot.build-image.imageName=personal-api:local
 ```
 
-The image command requires a local Docker-compatible runtime.
+The image command requires a local Docker-compatible runtime. The API uses the standard trust store. The build omits the optional Paketo helper for adding custom CA certificates at startup. Review the image configuration before introducing runtime certificate bindings.
 
 Example local checks:
 
