@@ -1,0 +1,1028 @@
+#darcy-dublin {
+  container-type: inline-size;
+  color-scheme: light dark;
+}
+#darcy-city {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --pad: clamp(24px, 4.7cqw, 56px);
+  --sky-ink: light-dark(#142b37, #162834);
+  --base: light-dark(#0d2937, #091f30);
+  --cream: light-dark(#fff3d9, #fff4df);
+  --accent: light-dark(#ffbf7b, #ffc68c);
+  --paper: light-dark(#fff8e9, #102b38);
+  --pen: light-dark(#12303b, #fff5df);
+  --rust: light-dark(#9e4325, #ffba75);
+  --radius: 4px;
+  --face: var(--serif);
+  background: var(--sky-fallback, #dde1df);
+  color: var(--sky-ink);
+  font: 400 15px/1.5 var(--sans);
+  text-align: left;
+  min-width: 0;
+  min-height: clamp(562px, 60cqw, 645px);
+  width: 100%;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  letter-spacing: normal;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+#darcy-city,
+#darcy-city * {
+  box-sizing: border-box;
+}
+#darcy-city :is(h1, h2, p, figure, dl, dd) {
+  margin: 0;
+  padding: 0;
+  letter-spacing: inherit;
+  font: inherit;
+  color: inherit;
+}
+#darcy-city :is(button, input, a, select) {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+#darcy-city button {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  box-shadow: none;
+}
+#darcy-city :is(button, a, input, select):focus-visible {
+  outline: 2.5px solid currentColor;
+  outline-offset: 3px;
+}
+#darcy-city [data-hide],
+#darcy-city [hidden] {
+  display: none !important;
+}
+#darcy-city .sr {
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  block-size: 1px;
+  inline-size: 1px;
+}
+#darcy-city svg {
+  display: block;
+  flex: none;
+}
+#darcy-city .sketch {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+#darcy-city canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+#darcy-city header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 var(--pad);
+  min-height: clamp(72px, 8cqw, 84px);
+}
+#darcy-city .mark {
+  font: 700 36px/0.95 var(--serif);
+  letter-spacing: -0.08em;
+}
+#darcy-city nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3.8cqw, 40px);
+  margin-right: 44px;
+}
+#darcy-city nav :is(a, button) {
+  min-height: 44px;
+  min-width: 44px;
+  font-weight: 550;
+  font-size: 14px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-decoration: none;
+}
+#darcy-city nav a svg {
+  width: 13px;
+  height: 13px;
+  transition: transform 0.19s ease-out;
+}
+#darcy-city nav :is(a, button)::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  height: 2px;
+  inset-inline: 0;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.19s ease-out;
+}
+#darcy-city nav button[aria-expanded="true"]::after {
+  transform: scaleX(1);
+}
+#darcy-city .front {
+  margin: clamp(16px, 2.4cqw, 27px) var(--pad) 0;
+}
+#darcy-city .tag {
+  font: 600 clamp(11px, 1.22cqw, 14px) / 1.4 var(--mono);
+  letter-spacing: 0.115em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+#darcy-city .tag::before {
+  content: "";
+  display: block;
+  width: 31px;
+  height: 1px;
+  background: currentColor;
+}
+#darcy-city h1 {
+  font: 400 9.95cqw/0.98 var(--face);
+  letter-spacing: -0.055em;
+  margin: 10px 0 14px -0.035em;
+}
+#darcy-city h1 i {
+  font-weight: 400;
+  letter-spacing: -0.067em;
+  margin-left: 0.05em;
+}
+#darcy-city .intro {
+  font-size: clamp(15px, 1.75cqw, 19px);
+  font-weight: 460;
+  letter-spacing: -0.018em;
+  line-height: 1.45;
+  max-width: 51ch;
+  text-wrap: pretty;
+}
+#darcy-city .story {
+  position: relative;
+  margin: 0 var(--pad);
+  width: min(434px, calc(100% - var(--pad) * 2));
+  padding: clamp(23px, 3.1cqw, 32px);
+  background: var(--paper);
+  color: var(--pen);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 40px #041e2733;
+  animation: sd-enter 0.23s ease-out both;
+}
+@keyframes sd-enter {
+  from {
+    transform: translateY(7px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+#darcy-city .story .tag {
+  font-size: 11px;
+  padding-right: 25px;
+}
+#darcy-city .cross {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+#darcy-city .cross svg {
+  width: 19px;
+  height: 19px;
+}
+#darcy-city .story .cross {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+}
+#darcy-city h2 {
+  font: 400 clamp(31px, 4.1cqw, 40px) / 1.08 var(--face);
+  letter-spacing: -0.044em;
+  margin: 22px 0 12px;
+}
+#darcy-city .story h2 i {
+  font-weight: inherit;
+  letter-spacing: -0.055em;
+}
+#darcy-city .story p {
+  font-size: 15px;
+  line-height: 1.53;
+  letter-spacing: -0.007em;
+  text-wrap: pretty;
+}
+#darcy-city .story p + p {
+  margin-top: 12px;
+}
+#darcy-city .outlinks a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font: 550 14px/1.2 var(--sans);
+  letter-spacing: -0.018em;
+  color: inherit;
+}
+#darcy-city input {
+  display: block;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--rust);
+}
+#darcy-city .outlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 21px;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 12px;
+}
+#darcy-city .outlinks a {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+#darcy-city .cta {
+  text-decoration: none;
+  white-space: nowrap;
+}
+#darcy-city .cta .short {
+  display: none;
+}
+@container (max-width:440px) {
+  #darcy-city .cta .full {
+    display: none;
+  }
+  #darcy-city .cta .short {
+    display: inline;
+  }
+}
+#darcy-city .cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 24px;
+  padding: 0 19px 0 22px;
+  min-height: 47px;
+  font-weight: 580;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  background: var(--cream);
+  color: var(--base);
+  border-radius: 26px;
+  transition: background 0.16s;
+}
+#darcy-city .cta:focus-visible {
+  outline-color: var(--cream);
+}
+#darcy-city .cta svg {
+  width: 21px;
+  height: 21px;
+  transition: transform 0.2s ease-out;
+}
+#darcy-city .tools {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-left: auto;
+}
+#darcy-city .tools button {
+  border-radius: 24px;
+  min-width: 44px;
+  height: 44px;
+  background: #082334b8;
+  box-shadow: inset 0 0 0 1px #fff3da70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition:
+    background 0.17s,
+    color 0.17s;
+}
+#darcy-city .tools button:focus-visible {
+  outline-color: var(--cream);
+}
+#darcy-city .tools button[aria-pressed="true"] {
+  color: var(--base);
+  background: var(--cream);
+}
+#darcy-city .tools svg {
+  width: 20px;
+  height: 20px;
+}
+#darcy-city .clock {
+  font: 400 29px/1 var(--serif);
+  min-width: 71px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+#darcy-city .range {
+  position: relative;
+  flex: 1;
+}
+#darcy-city .range::before {
+  content: "";
+  position: absolute;
+  inset: 18px 8px auto;
+  height: 8px;
+  border-radius: 8px;
+  /* Split the ramp at noon to reduce the cost of the first paint on mobile. */
+  background:
+    linear-gradient(
+      90deg,
+      #384780,
+      #926d99 calc(var(--dawn, 26%) - 6%),
+      #ffaa76 var(--dawn, 26%),
+      #ffe4a0 calc(var(--dawn, 26%) + 6%),
+      #9ddbdf var(--midday, 51%),
+      transparent var(--midday, 51%)
+    ),
+    linear-gradient(
+      90deg,
+      #9ddbdf var(--midday, 51%),
+      #eac182 calc(var(--dusk, 80%) - 6%),
+      #f68157 var(--dusk, 80%),
+      #885384 calc(var(--dusk, 80%) + 6%),
+      #40578a
+    );
+}
+#darcy-city .range input {
+  background: transparent;
+  z-index: 1;
+  position: relative;
+  border: 0;
+  box-shadow: none;
+  appearance: none;
+  -webkit-appearance: none;
+  accent-color: var(--cream);
+}
+#darcy-city .range input::-webkit-slider-runnable-track {
+  height: 10px;
+  background: transparent;
+  border: 0;
+}
+#darcy-city .range input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 17px;
+  height: 27px;
+  border: 3px solid var(--cream);
+  background: #122c3280;
+  margin-top: -9px;
+  box-shadow: 0 2px 6px #0005;
+  border-radius: 8px;
+}
+#darcy-city .range input::-moz-range-thumb {
+  width: 12px;
+  height: 22px;
+  border: 3px solid var(--cream);
+  background: #122c3280;
+  border-radius: 9px;
+}
+#darcy-city .scene-picks {
+  display: flex;
+  gap: clamp(5px, 1cqw, 12px);
+  align-items: center;
+}
+#darcy-city .scene-picks button {
+  display: grid;
+  place-items: center;
+  gap: 3px;
+  padding: 5px 7px;
+  min-width: 46px;
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 7px;
+  line-height: 1.25;
+}
+@media (hover: hover) {
+  #darcy-city nav a:hover svg {
+    transform: translate(1px, -1px);
+  }
+  #darcy-city nav :is(a, button):hover::after {
+    transform: scaleX(1);
+  }
+  #darcy-city .cross:hover {
+    background: color-mix(in srgb, currentColor 8%, transparent);
+  }
+  #darcy-city .outlinks a:hover {
+    color: var(--rust);
+  }
+  #darcy-city .cta:hover {
+    background: var(--accent);
+  }
+  #darcy-city .cta:hover svg {
+    transform: translate(2px, -2px);
+  }
+  #darcy-city .tools button:hover {
+    box-shadow: inset 0 0 0 1.5px var(--cream);
+  }
+  #darcy-city .tools button:hover:not([aria-pressed="true"]) {
+    background: color-mix(in srgb, var(--base) 82%, var(--cream));
+  }
+  #darcy-city .scene-picks button:hover {
+    background: #ffffff14;
+  }
+}
+#darcy-city .scene-picks svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  stroke-width: 1.45;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+#darcy-city .scene-picks button[aria-pressed="true"] {
+  color: var(--accent);
+  background: #ffd3a013;
+  box-shadow: inset 0 0 0 1px #ffcf9066;
+}
+@container (max-width:670px) {
+  #darcy-city {
+    --pad: clamp(18px, 5.3cqw, 32px);
+    min-height: clamp(630px, 120cqw, 704px);
+  }
+  #darcy-city header {
+    min-height: 74px;
+  }
+  #darcy-city nav {
+    margin-right: 0;
+    gap: clamp(11px, 4.7cqw, 25px);
+  }
+  #darcy-city nav :is(a, button) {
+    font-size: 13px;
+  }
+  #darcy-city .mark {
+    font-size: 32px;
+  }
+  #darcy-city .front {
+    margin-top: 18px;
+  }
+  #darcy-city .front .tag {
+    font-size: 11px;
+  }
+  #darcy-city .front .tag::before {
+    width: 21px;
+  }
+  #darcy-city h1 {
+    font-size: clamp(53px, 17.1cqw, 82px);
+    line-height: 0.89;
+    margin: 17px 0 19px;
+  }
+  #darcy-city h1 i {
+    display: block;
+    margin-left: 0;
+  }
+  #darcy-city .intro {
+    max-width: 29ch;
+    font-size: clamp(14px, 4cqw, 17px);
+  }
+  #darcy-city .cta {
+    gap: 15px;
+    padding-inline: 16px;
+    min-height: 45px;
+  }
+  #darcy-city .actions {
+    gap: 6px;
+  }
+  #darcy-city .tools {
+    gap: 5px;
+  }
+  #darcy-city .scene-picks button {
+    display: flex;
+    justify-content: center;
+    min-height: 44px;
+    flex: 1;
+    gap: 7px;
+    padding: 6px 4px;
+    min-width: 0;
+  }
+  #darcy-city .scene-picks svg {
+    width: 18px;
+    height: 18px;
+  }
+  #darcy-city .clock {
+    font-size: 25px;
+    min-width: 64px;
+  }
+}
+@container (max-width:460px) {
+  #darcy-city {
+    min-height: 656px;
+  }
+  #darcy-city .story {
+    padding: 22px 20px;
+  }
+  #darcy-city .story p {
+    font-size: 14px;
+    line-height: 1.48;
+  }
+  #darcy-city .cta {
+    gap: 12px;
+    font-size: 13px;
+    padding: 0 14px 0 16px;
+  }
+  #darcy-city .cta svg {
+    width: 18px;
+  }
+}
+@container (max-width:363px) {
+  #darcy-city {
+    --pad: 15px;
+    min-height: 636px;
+  }
+  #darcy-city .cta {
+    gap: 7px;
+    padding: 0 12px;
+  }
+  #darcy-city .cta svg {
+    width: 16px;
+  }
+  #darcy-city .scene-picks button {
+    display: grid;
+    gap: 3px;
+    padding: 4px;
+  }
+  #darcy-city .tools {
+    gap: 3px;
+  }
+  #darcy-city .story {
+    padding-inline: 16px;
+  }
+}
+
+@container (max-width:302px) {
+  #darcy-city .cta {
+    padding: 0 13px;
+  }
+  #darcy-city .cta svg {
+    display: none;
+  }
+}
+#darcy-city :is(button, a, select, input[type="range"]) {
+  cursor: pointer;
+}
+#darcy-city .sketch {
+  pointer-events: none;
+  background: linear-gradient(to bottom, #bac6cd, #ffc68c 60%, var(--base) 85%);
+}
+#darcy-city .sketch {
+  overflow: hidden;
+  contain: strict;
+}
+#darcy-city #city-clouds {
+  position: absolute;
+  top: 0;
+  left: -12%;
+  width: 124%;
+  height: 54%;
+  animation: sd-clouds var(--drift, 52s) ease-in-out infinite alternate;
+  animation-direction: var(--bearing, alternate);
+  animation-delay: -12s;
+}
+@keyframes sd-clouds {
+  0% {
+    transform: translate3d(-9%, 0, 0);
+  }
+  100% {
+    transform: translate3d(9%, 0, 0);
+  }
+}
+#darcy-city .flock {
+  position: absolute;
+  width: 15%;
+  height: 9%;
+  left: 79%;
+  top: 20%;
+  animation: sd-flight 27s ease-in-out -10s infinite alternate;
+  color: var(--birds);
+}
+#darcy-city .flock svg {
+  position: absolute;
+  width: clamp(8px, 1.67cqw, 34px);
+  height: auto;
+  overflow: visible;
+  animation: sd-wings 6.4s ease-in-out infinite;
+  transform-origin: 50% 70%;
+}
+#darcy-city .flock svg:nth-child(1) {
+  top: 44%;
+  left: 2%;
+  width: 9%;
+  animation-delay: -0.5s;
+}
+#darcy-city .flock svg:nth-child(2) {
+  top: 82%;
+  left: 22%;
+  animation-delay: -3.8s;
+}
+#darcy-city .flock svg:nth-child(3) {
+  top: 50%;
+  left: 38%;
+  width: 14%;
+  animation-delay: -1.3s;
+}
+#darcy-city .flock svg:nth-child(4) {
+  top: 12%;
+  left: 62%;
+  width: 8%;
+  animation-delay: -4.7s;
+}
+#darcy-city .flock svg:nth-child(5) {
+  top: 23%;
+  left: 83%;
+  animation-delay: -2.5s;
+}
+@keyframes sd-flight {
+  0% {
+    transform: translate3d(-48%, -25%, 0) rotate(-4deg);
+  }
+  42% {
+    transform: translate3d(-15%, 2%, 0) rotate(3deg);
+  }
+  75% {
+    transform: translate3d(9%, -11%, 0) rotate(-2deg);
+  }
+  100% {
+    transform: translate3d(25%, 2%, 0) rotate(5deg);
+  }
+}
+@keyframes sd-wings {
+  0%,
+  32%,
+  64%,
+  100% {
+    transform: scaleY(0.9) rotate(-5deg);
+  }
+  37%,
+  47%,
+  57% {
+    transform: scaleY(-0.42) rotate(-7deg);
+  }
+  42%,
+  52% {
+    transform: scaleY(1.05) rotate(-2deg);
+  }
+}
+#darcy-city[data-still] #city-clouds,
+#darcy-city[data-still] .sketch * {
+  animation-play-state: paused;
+}
+#darcy-city footer {
+  position: relative;
+  margin: auto 0 0;
+  padding: 16px var(--pad) 0;
+  color: var(--cream);
+  background: linear-gradient(180deg, transparent, var(--base) 95%);
+}
+#darcy-city .actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0;
+}
+#darcy-city .tools {
+  gap: 9px;
+}
+#darcy-city .tools #city-time {
+  padding: 0 15px;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 510;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  line-height: 1;
+}
+#darcy-city .tools .condition {
+  font-weight: 440;
+}
+#darcy-city .tools .condition:empty {
+  display: none;
+}
+#darcy-city .tools .weather-icon {
+  width: 21px;
+  height: 21px;
+}
+#darcy-city .tools .chevron {
+  width: 13px;
+  height: 13px;
+}
+#darcy-city .tools #city-clock {
+  font: 500 14px/1 var(--mono);
+  padding-left: 12px;
+  border-left: 1px solid #fff3da66;
+}
+#darcy-city .tools .place {
+  font-weight: 610;
+}
+#darcy-city[data-preview] .tools .place {
+  color: var(--accent);
+}
+#darcy-city .attribution {
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  color: #e3edf2;
+  font: 400 11px/1.26 var(--sans);
+  white-space: nowrap;
+}
+#darcy-city .attribution a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  text-underline-offset: 3px;
+  text-decoration-color: #cdd8dd70;
+}
+#darcy-city .attribution {
+  background: var(--base);
+  margin-inline: calc(-1 * var(--pad));
+  padding-inline: var(--pad);
+}
+#darcy-city .attribution a:hover {
+  text-decoration-color: currentColor;
+}
+#darcy-city .observation {
+  margin-right: 3px;
+}
+@container (min-width:807px) {
+  /* The wide weather button already includes the preview label and condition. */
+  #darcy-city[data-preview] .actions:not([hidden]) ~ .attribution .observation {
+    display: none;
+  }
+}
+#darcy-city .tuner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1px;
+}
+#darcy-city footer:has(.tuner:not([hidden])) {
+  background: linear-gradient(180deg, transparent 0%, #071c2fdf 23%, var(--base) 82%);
+}
+#darcy-city .timeline,
+#darcy-city .selection {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2.2cqw, 25px);
+}
+#darcy-city .selection {
+  gap: 10px;
+}
+#darcy-city .scene-picks button {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 6px;
+}
+#darcy-city .forecast {
+  position: relative;
+  width: 182px;
+  min-width: 0;
+}
+#darcy-city .forecast svg {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+#darcy-city .forecast select,
+#darcy-city :is(#city-now, #city-motion) {
+  appearance: none;
+  border-radius: 26px;
+  padding: 0 15px;
+  min-height: 44px;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  font-weight: 520;
+  background: #082334b8;
+  border: 1px solid #fff3da70;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+#darcy-city .forecast select {
+  width: 100%;
+  padding-right: 33px;
+  text-overflow: ellipsis;
+}
+#darcy-city .forecast option {
+  color: var(--cream);
+  background: var(--base);
+}
+#darcy-city #city-now {
+  color: var(--base);
+  background: var(--cream);
+  white-space: nowrap;
+}
+#darcy-city #city-now:focus-visible {
+  outline-color: var(--cream);
+}
+#darcy-city .selection-note {
+  margin-left: auto;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+#darcy-city #city-motion svg {
+  width: 19px;
+  height: 19px;
+}
+#darcy-city #city-motion {
+  min-width: 44px;
+}
+#darcy-city #city-motion:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+@media (hover: hover) {
+  #darcy-city .tuner :is(button:not(:disabled), select):hover {
+    box-shadow: inset 0 0 0 1px var(--cream);
+  }
+}
+@container (max-width:806px) {
+  #darcy-city .selection-note,
+  #darcy-city .tools .condition {
+    display: none;
+  }
+  #darcy-city #city-motion {
+    margin-left: auto;
+  }
+}
+@container (max-width:670px) {
+  #darcy-city .flock {
+    top: 26%;
+    left: 74%;
+    width: 20%;
+    height: 8%;
+  }
+  #darcy-city .flock svg {
+    width: 15%;
+  }
+  #darcy-city .timeline {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    gap: 1px 12px;
+  }
+  #darcy-city .timeline .cross {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  #darcy-city .scene-picks {
+    grid-column: 1/-1;
+    grid-row: 2;
+    justify-content: space-between;
+  }
+  #darcy-city .scene-picks button {
+    justify-content: center;
+    flex: 1;
+    gap: 5px;
+    padding: 4px;
+    min-width: 0;
+  }
+  #darcy-city .tools {
+    gap: 6px;
+  }
+  #darcy-city .tools #city-time {
+    gap: 7px;
+    padding: 0 13px;
+    font-size: 13px;
+  }
+  #darcy-city .tools #city-clock {
+    font-size: 13px;
+    padding-left: 9px;
+  }
+  #darcy-city .attribution {
+    font-size: 11px;
+    gap: 5px;
+  }
+  #darcy-city .forecast {
+    width: auto;
+    flex: 1;
+    max-width: 200px;
+  }
+  #darcy-city .selection {
+    gap: 6px;
+  }
+  #darcy-city .forecast select {
+    font-size: 16px;
+    padding-left: 13px;
+  }
+  #darcy-city footer:has(.tuner:not([hidden])) {
+    background: linear-gradient(180deg, transparent, #071c2fee 15%, var(--base) 83%);
+  }
+}
+@container (max-width:560px) {
+  #darcy-city .tools .place {
+    display: none;
+  }
+  #darcy-city .tools {
+    gap: 5px;
+  }
+  #darcy-city #city-motion span {
+    display: none;
+  }
+  #darcy-city #city-motion {
+    padding: 0;
+  }
+  #darcy-city #city-now {
+    padding: 0 11px;
+    font-size: 13px;
+  }
+  #darcy-city .attribution {
+    justify-content: space-between;
+  }
+  #darcy-city .observation {
+    margin-right: auto;
+  }
+  #darcy-city .observation::before {
+    content: attr(data-compact-prefix);
+  }
+}
+@container (max-width:400px) {
+  #darcy-city #city-now svg {
+    display: none;
+  }
+  #darcy-city .selection {
+    gap: 5px;
+  }
+  #darcy-city .tools #city-time {
+    padding: 0 11px;
+    gap: 7px;
+  }
+  #darcy-city .forecast select {
+    padding: 0 24px 0 9px;
+  }
+  #darcy-city .forecast svg {
+    right: 7px;
+  }
+}
+@container (max-width:330px) {
+  #darcy-city .tools .chevron {
+    display: none;
+  }
+  #darcy-city #city-now .wide {
+    display: none;
+  }
+  #darcy-city #city-now {
+    min-width: 45px;
+    text-transform: capitalize;
+  }
+  #darcy-city .tools #city-time {
+    gap: 5px;
+    padding-inline: 8px;
+  }
+  #darcy-city .tools #city-clock {
+    padding-left: 6px;
+  }
+  #darcy-city .scene-picks button svg {
+    display: none;
+  }
+  #darcy-city .tools .weather-icon {
+    width: 17px;
+  }
+  #darcy-city .attribution {
+    font-size: 10.5px;
+    gap: 4px;
+  }
+  #darcy-city #city-now {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #darcy-city *,
+  #darcy-city ::after,
+  #darcy-city ::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,46 +1,25 @@
 # Personal Site Direction and Content Model
 
-This document defines the first public content direction for the personal site before the homepage is rewritten. It keeps the first release intentionally small and public-safe.
+This is the public content model for the personal site. The [public content inventory](public-content-inventory.md) records the current wording and publication boundaries.
 
 ## Audience
 
-The site should primarily serve:
-
-- Recruiters who need a fast read on professional focus, technical range, and contact paths.
-- Engineering peers who want to understand the kind of systems, standards, and craft represented by the work.
+Recruiters need to see Stephen’s professional focus, technical range and contact details quickly. Engineering peers can follow the link to the public code.
 
 ## Direction
 
 The first version should feel sleek, professional, and specific to Stephen Darcy without relying on employment-specific project detail.
 
-The homepage should answer one clear question quickly: what kind of engineer is this? Useful public-safe examples for the opening slice include:
-
-- `Stephen Darcy builds production-shaped software across frontend, backend, cloud, and automation.`
-- `Stephen Darcy is a software engineer focused on polished interfaces, reliable services, and secure delivery practices.`
-- `Stephen Darcy works across TypeScript, Java, Spring Boot, AWS-oriented architecture, CI/CD, and observability.`
-
-The exact homepage line can change in Issue #2, but it should stay factual, direct, and easy to scan.
+Start with Stephen’s name, his public title of senior software engineer and one sentence about usability and maintainability. Let the Dublin street illustration set the scene. Visitors can explore the time and weather while the work and contact actions remain easy to find.
 
 ## Initial Content Model
 
-Keep the first release intentionally tiny:
-
-- `Hero`: full name, short professional positioning, and links to GitHub and LinkedIn.
-- `About`: concise professional summary focused on engineering style, technical range, and public-safe interests.
-- `Stack`: a compact list of technologies and practices that are safe to mention publicly, including TypeScript, Next.js, Java, Spring Boot, OpenAPI, AWS-oriented deployment, Docker, GitHub Actions, testing, security hygiene, and observability.
-- `Contact`: GitHub and LinkedIn as the initial contact routes.
+- The introduction includes a name, a GitHub link and a short statement about building software that is easy to use and change.
+- About briefly covers interfaces, APIs, testing and releases, with one sentence on sea fishing, gaming and cooking.
+- Contact includes LinkedIn and the optional public email configured at build time.
 
 Do not add selected work, project case studies, screenshots, metrics, employment-specific implementation details, private systems, family/private material, or direct personal contact details until they are intentionally prepared for public use.
 
-## Homepage Guidance for Issue #2
+## Work and contact
 
-The next homepage PR should introduce Stephen first. It should not start with a project gallery.
-
-Good first-slice patterns:
-
-- Name plus professional positioning.
-- Short builder statement with public-safe technology range.
-- GitHub and LinkedIn actions.
-- One compact support section for stack or working principles.
-
-The homepage should avoid generic portfolio filler, oversized claims, and placeholders. It should read as a small but finished professional first slice.
+Work opens the public GitHub profile. Add individual projects only when they have useful public documentation, reviewable code and a clear account of Stephen’s contribution. Keep the introduction readable and the contact links accessible when scripts or weather data are unavailable.

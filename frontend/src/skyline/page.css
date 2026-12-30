@@ -1,0 +1,121 @@
+/* Full-height layout for the exported site. Narrow windows can still scroll and zoom. */
+#darcy-dublin #darcy-city {
+  min-height: max(100svh, clamp(562px, 53cqw, 1140px));
+  --pad: clamp(24px, 4.7cqw, 102px);
+}
+#darcy-city header {
+  min-height: clamp(76px, 8cqw, 148px);
+}
+#darcy-city .mark {
+  font-size: clamp(36px, 3.8cqw, 70px);
+}
+#darcy-city nav {
+  margin-right: 0;
+  gap: clamp(25px, 3.8cqw, 75px);
+}
+#darcy-city nav :is(a, button) {
+  font-size: clamp(15px, 1.3cqw, 21px);
+}
+#darcy-city h1 {
+  font-size: min(9.95cqw, 212px);
+}
+#darcy-city .front {
+  margin-top: clamp(16px, 2.4cqw, 46px);
+}
+#darcy-city .tag {
+  font-size: clamp(12px, 1.1cqw, 18px);
+}
+#darcy-city .intro {
+  font-size: clamp(16px, 1.7cqw, 29px);
+}
+#darcy-city .cta,
+#darcy-city .tools #city-time {
+  font-size: clamp(14px, 1.2cqw, 19px);
+}
+#darcy-city .attribution {
+  font-size: clamp(11px, 0.94cqw, 14px);
+}
+@container (min-width:1240px) {
+  #darcy-city .actions .tools button,
+  #darcy-city .actions .cta {
+    height: 52px;
+    min-width: 52px;
+  }
+  #darcy-city .tools #city-clock {
+    font-size: 16px;
+  }
+  #darcy-city .actions .cta {
+    padding-inline: 26px;
+  }
+  #darcy-city .attribution {
+    min-height: 44px;
+  }
+}
+@media (min-aspect-ratio: 5/3) {
+  @container (min-width:860px) {
+    #darcy-city header {
+      min-height: clamp(64px, 6.6cqw, 136px);
+    }
+    #darcy-city .front {
+      margin-top: clamp(10px, 1.1cqw, 24px);
+    }
+  }
+}
+@container (max-width:670px) {
+  #darcy-dublin #darcy-city {
+    --pad: clamp(15px, 5.3cqw, 32px);
+    min-height: max(100svh, clamp(650px, 120cqw, 718px));
+  }
+  #darcy-city header {
+    min-height: clamp(74px, 10svh, 90px);
+  }
+  #darcy-city .mark {
+    font-size: 32px;
+  }
+  #darcy-city nav {
+    gap: clamp(10px, 4.5cqw, 25px);
+  }
+  #darcy-city nav :is(a, button) {
+    font-size: 14px;
+  }
+  #darcy-city .front {
+    margin-top: clamp(18px, 5svh, 62px);
+  }
+  #darcy-city h1 {
+    font-size: clamp(53px, 17.1cqw, 82px);
+    margin-top: 20px;
+  }
+  #darcy-city .intro {
+    font-size: clamp(14px, 4.25cqw, 18px);
+  }
+  #darcy-city .tag {
+    font-size: 11px;
+  }
+  #darcy-city .cta,
+  #darcy-city .tools #city-time {
+    font-size: 13px;
+  }
+}
+@container (max-width:340px) {
+  #darcy-city nav :is(a, button) {
+    font-size: 13px;
+  }
+  #darcy-city .attribution {
+    font-size: 10.5px;
+  }
+}
+@media (scripting: none) {
+  #darcy-city .tools,
+  #darcy-city nav button,
+  #darcy-city .attribution {
+    display: none;
+  }
+  #darcy-city .actions {
+    padding-bottom: 26px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

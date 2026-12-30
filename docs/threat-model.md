@@ -26,7 +26,8 @@ The initial goal is low steady-state cost with strong engineering signals: stati
 
 ## Trust Boundaries
 
-- Public browser to website hosting.
+- Public browser to the static portfolio on Cloudflare. The exported HTML includes the public contact address when configured.
+- Public browser to Open-Meteo for Dublin conditions and daylight times. The request uses fixed city coordinates and omits credentials and the referrer. The provider can see the visitor’s IP address.
 - Public browser to backend API.
 - CI runner to repository contents and GitHub token.
 - CI runner to package registries and container registries.
@@ -51,6 +52,7 @@ The initial goal is low steady-state cost with strong engineering signals: stati
 - Keep bot remediation PR-only; no automatic merges.
 - Require CI checks and review before `main`.
 - Validate and encode all untrusted input.
+- Validate weather responses and the tab’s cached reading before rendering. Discard stale conditions and keep navigation and contact links usable during outages.
 - Keep CORS explicit and narrow.
 - Use secure headers on frontend hosting and API responses.
 - Prefer generated typed clients from OpenAPI over handwritten API drift.
