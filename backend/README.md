@@ -4,7 +4,7 @@ This directory contains the public Spring Boot API.
 
 ## Ownership
 
-- Framework: Spring Boot 3.5.x.
+- Framework: Spring Boot 4.2.x. See [ADR 0011](../docs/adr/0011-spring-boot-4.md).
 - Runtime: Java 21.
 - Build: Maven.
 - Packaging: executable Spring Boot jar and Spring Boot buildpack image.
