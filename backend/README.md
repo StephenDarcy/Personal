@@ -57,7 +57,7 @@ cd backend
 mvn --batch-mode spring-boot:build-image -Dspring-boot.build-image.imageName=personal-api:local
 ```
 
-The image command requires a local Docker-compatible runtime.
+The image command requires a local Docker-compatible runtime. The API uses the standard trust store. The build omits the optional Paketo helper for adding custom CA certificates at startup. Review the image configuration before introducing runtime certificate bindings.
 
 Example local checks:
 
